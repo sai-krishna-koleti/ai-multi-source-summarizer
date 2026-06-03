@@ -10,4 +10,4 @@ youtube-transcript-api==1.2.4
 unstructured==0.18.13
 validators==0.35.0
 python-dotenv==1.1.1
-pytube=15.0.0
+pytube==15.0.0
